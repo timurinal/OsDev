@@ -2,7 +2,7 @@
 
 ## Commit identity (required)
 
-Commit under **your own model identity**, never the human user (timurinal). Forgejo links commits by author email.
+Commit under **your own model identity**, never the human user (timurinal). A git host (Forgejo, GitHub, …) links a commit to an account by its author email.
 
 - DeepSeek -> `git -c user.name=deepseek -c user.email=deepseek@aemy.me commit -m "..."` (or `agent-git-identity deepseek`)
 - GLM      -> `glm <glm@aemy.me>`
